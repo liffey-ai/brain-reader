@@ -1,0 +1,31 @@
+{
+  "name": "liffey-brain-reader",
+  "version": "1.0.0",
+  "description": "Read your Liffey commercial brain from your brain's own database with your own AI, over MCP. Read only.",
+  "type": "module",
+  "bin": {
+    "liffey-brain-reader": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "pg": "^8.13.0",
+    "zod": "^3.25.0"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/liffey-ai/brain-reader",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liffey-ai/brain-reader"
+  },
+  "bugs": {
+    "url": "https://github.com/liffey-ai/brain-reader/issues"
+  }
+}
