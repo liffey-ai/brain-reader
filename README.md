@@ -1,3 +1,12 @@
+<p>
+  <a href="https://liffey.ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-white.svg">
+      <img src="assets/logo-black.svg" alt="Liffey" width="180">
+    </picture>
+  </a>
+</p>
+
 # Liffey brain reader
 
 Your own AI reads your commercial brain straight from your brain's own database, with this small read-only MCP server.
